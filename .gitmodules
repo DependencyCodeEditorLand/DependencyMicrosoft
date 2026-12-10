@@ -2,3 +2,4 @@
 	path = Dependency
 	url = ssh://git@github.com/DependencyCodeEditorLand/DependencyMicrosoftDependency.git
 	ignore = all
+	branch = Current
