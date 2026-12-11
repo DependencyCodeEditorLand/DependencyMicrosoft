@@ -3,9 +3,9 @@
 		<td colspan="1">
 			<h3 align="center">
 				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://editor.land/Image/GitHub/Cargo.png" />
-					<source media="(prefers-color-scheme: light)" srcset="https://editor.land/Image/GitHub/Cargo.png" />
-					<img width="28" alt="" src="https://editor.land/Image/GitHub/Cargo.png" />
+					<source media="(prefers-color-scheme: dark)" srcset="https://editor.land/Dark/Image/Microsoft.svg" />
+					<source media="(prefers-color-scheme: light)" srcset="https://editor.land/Image/Microsoft.svg" />
+					<img width="28" alt="" src="https://editor.land/Image/Microsoft.svg" />
 				</picture>
 			</h3>
 		</td>
@@ -15,107 +15,49 @@
 			</h3>
 		</td>
 	</tr>
-</table>
-<table>
-	<tr>
-		<td colspan="1">
-			<h3 align="center">
-				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://editor.land/Image/GitHub/Cargo.png" />
-					<source media="(prefers-color-scheme: light)" srcset="https://editor.land/Image/GitHub/Cargo.png" />
-					<img width="28" alt="" src="https://editor.land/Image/GitHub/Cargo.png" />
-				</picture>
-			</h3>
-		</td>
-		<td colspan="3" valign="top">
-			<h3 align="center">
-				Dependency&#x2001;📦
-			</h3>
-		</td>
-	</tr>
 	<tr>
 		<td valign="top" colspan="1">
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftCargo" target="_blank">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/DependencyMicrosoftDependency" target="_blank">
 				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/CodeEditorLand/DependencyMicrosoftCargo?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/CodeEditorLand/DependencyMicrosoftCargo?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/last-commit/CodeEditorLand/DependencyMicrosoftCargo?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/DependencyMicrosoftDependency?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/DependencyMicrosoftDependency?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/DependencyMicrosoftDependency?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
 				</picture>
 			</a>
 			<br />
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftCargo" target="_blank">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/DependencyMicrosoftDependency" target="_blank">
 				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/CodeEditorLand/DependencyMicrosoftCargo?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/CodeEditorLand/DependencyMicrosoftCargo?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/issues/CodeEditorLand/DependencyMicrosoftCargo?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/DependencyMicrosoftDependency?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/DependencyMicrosoftDependency?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/issues/DependencyCodeEditorLand/DependencyMicrosoftDependency?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
 				</picture>
 			</a>
 			<br />
 		</td>
 		<td valign="top" colspan="1">
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftCargo" target="_blank">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/DependencyMicrosoftDependency" target="_blank">
 				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/CodeEditorLand/DependencyMicrosoftCargo?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/CodeEditorLand/DependencyMicrosoftCargo?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/stars/CodeEditorLand/DependencyMicrosoftCargo?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/DependencyMicrosoftDependency?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/DependencyMicrosoftDependency?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/stars/DependencyCodeEditorLand/DependencyMicrosoftDependency?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
 				</picture>
 			</a>
 			<br />
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftCargo" target="_blank">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/DependencyMicrosoftDependency" target="_blank">
 				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/CodeEditorLand/DependencyMicrosoftCargo/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/CodeEditorLand/DependencyMicrosoftCargo/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/downloads/CodeEditorLand/DependencyMicrosoftCargo/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/DependencyMicrosoftDependency/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/DependencyMicrosoftDependency/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/downloads/DependencyCodeEditorLand/DependencyMicrosoftDependency/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
 				</picture>
 			</a>
 			<br />
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftCargo" target="_blank">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/DependencyMicrosoftDependency" target="_blank">
 				<b>
-					Cargo + Microsoft&#x2001;📦
+					Dependency&#x2001;📦
 				</b>
 			</a>
 		</td>
-		<td valign="top" colspan="1">
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftNPM" target="_blank">
-				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/CodeEditorLand/DependencyMicrosoftNPM?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/CodeEditorLand/DependencyMicrosoftNPM?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/last-commit/CodeEditorLand/DependencyMicrosoftNPM?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
-				</picture>
-			</a>
-			<br />
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftNPM" target="_blank">
-				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/CodeEditorLand/DependencyMicrosoftNPM?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/CodeEditorLand/DependencyMicrosoftNPM?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/issues/CodeEditorLand/DependencyMicrosoftNPM?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
-				</picture>
-			</a>
-			<br />
-		</td>
-		<td valign="top" colspan="1">
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftNPM" target="_blank">
-				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/CodeEditorLand/DependencyMicrosoftNPM?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/CodeEditorLand/DependencyMicrosoftNPM?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/stars/CodeEditorLand/DependencyMicrosoftNPM?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
-				</picture>
-			</a>
-			<br />
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftNPM" target="_blank">
-				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/CodeEditorLand/DependencyMicrosoftNPM/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
-					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/CodeEditorLand/DependencyMicrosoftNPM/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
-					<img src="https://img.shields.io/github/downloads/CodeEditorLand/DependencyMicrosoftNPM/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
-				</picture>
-			</a>
-			<br />
-			<a href="https://GitHub.Com/CodeEditorLand/DependencyMicrosoftNPM" target="_blank">
-				<b>
-					NPM + Microsoft&#x2001;📦
-				</b>
-			</a>
-		</td>
+		<td valign="top" colspan="2"></td>
 	</tr>
 </table>
 
@@ -181,3 +123,11 @@ This project is funded through
 		</tr>
 	</tbody>
 </table>
+
+---
+
+**Project Maintainers:** Source Open
+([Source/Open@Editor.Land](mailto:Source/Open@Editor.Land)) |
+[GitHub Repository](https://GitHub.Com/DependencyCodeEditorLand/DependencyMicrosoft)
+|
+[Report an Issue](https://GitHub.Com/DependencyCodeEditorLand/DependencyMicrosoft/issues)
